@@ -1,0 +1,22 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+}
+
+.form-container {
+  max-width: 500px;
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.error-text {
+  color: #dc3545;
+  font-size: 0.85rem;
+  display: none;
+}
+
+.success-msg {
+  display: none;
+}

@@ -1,0 +1,81 @@
+/*
+   Global Styles
+ */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* 
+   Section Styles
+ */
+.cards-section {
+  background-color: #f8f9fa;
+}
+
+.section-header h2 {
+  font-weight: 700;
+  color: #222;
+}
+
+.section-header p {
+  color: #666;
+  max-width: 500px;
+  margin: auto;
+}
+
+/* 
+   Card Styles
+ */
+.service-card {
+  background-color: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  height: 100%;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* 
+   Card Content
+*/
+.service-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.service-card h4 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* 
+   Button Styling
+*/
+.service-card .btn {
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-size: 14px;
+}
+
+/*
+   Mobile Optimization
+ */
+@media (max-width: 576px) {
+  .service-card {
+    padding: 25px 20px;
+  }
+}

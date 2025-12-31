@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechHive — Smart Solutions</title>
+  <meta name="description" content="TechHive — modern tech solutions. Landing page demo." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+  <!--NAVBAR -->
+  <header class="site-header" id="top">
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="container navbar-inner">
+        <!--logo-->
+        <a href="#" class="logo" aria-label="TechHive Home">
+          <span class="logo-text">TechHive</span>
+        </a>
+        <!-- Navbar links -->
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+         <i class="bi bi-list"></i>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-primary" href="#contact">Get Started</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!--  HERO SECTION -->
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Build smarter with <span>TechHive</span></h1>
+          <p class="hero-sub">Modern UI, fast performance and analytics — all in one place. Launch your product faster.</p>
+          <div class="hero-cta">  <!--Call To Action-->
+            <a class="btn btn-primary" href="#contact">Get Started</a>
+            <a class="btn btn-ghost" href="#features">Learn More</a>
+          </div>
+        </div>
+        <!--Image-->
+        <div class="hero-media" aria-hidden="true">
+          <img src="Contents/undraw_remote-worker_0l91.svg" alt="Illustration of dashboard and analytics">
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="features-section">
+      <div class="container section-header">
+        <h2>Features</h2>
+        <p class="muted">Everything you need to run modern web apps.</p>
+      </div>
+
+      <div class="container features-grid">
+        <div class="feature-card">
+          <i class="bi bi-rocket feature-icon" aria-hidden="true"></i>
+          <h3>Fast Deployment</h3>
+          <p>Ship features quickly with a lightweight and optimized codebase.</p>
+        </div>
+
+        <div class="feature-card">
+          <i class="bi bi-shield-lock feature-icon" aria-hidden="true"></i>
+          <h3>Secure by Design</h3>
+          <p>Best practices and secure defaults protect your data.</p>
+        </div>
+
+        <div class="feature-card">
+          <i class="bi bi-graph-up feature-icon" aria-hidden="true"></i>
+          <h3>Powerful Analytics</h3>
+          <p>Visualize metrics and make data-driven decisions.</p>
+        </div>
+
+        <div class="feature-card">
+          <i class="bi bi-phone feature-icon" aria-hidden="true"></i>
+          <h3>Responsive UI</h3>
+          <p>Beautiful on mobile, tablet, and desktop — built mobile-first.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS  -->
+    <section id="testimonials" class="testimonials-section" aria-label="Testimonials">
+      <div class="container section-header">
+        <h2>What our users say</h2>
+      </div>
+
+      <div class="container testimonials-wrapper">
+        <div class="testimonials-slider" id="testimonial-slider" data-autoplay="true" data-interval="5000">
+          <!-- Slide 1 -->
+          <blockquote class="testimonial-slide" data-index="0">
+            <p>“TechHive helped our team reduce release time by 50%. The UI is clean and the analytics are spot-on.”</p>
+            <footer>
+              <img src="Contents/png-clipart-professional-computer-icons-avatar-job-avatar-heroes-computer-thumbnail.png" alt="User photo of Sana">
+              <cite>Sana Khan — Product Manager</cite>
+            </footer>
+          </blockquote>
+
+          <!-- Slide 2 -->
+          <blockquote class="testimonial-slide" data-index="1" hidden>
+            <p>“Excellent developer experience and amazing support.”</p>
+            <footer>
+              <img src="Contents/person2.png" alt="User photo of Ali">
+              <cite>Ali Raza — CTO</cite>
+            </footer>
+          </blockquote>
+        </div>
+
+        <!-- controls -->
+        <div class="testimonial-controls">
+          <button class="prev" aria-label="Previous testimonial"><i class="bi bi-chevron-left"></i></button>
+          <button class="next" aria-label="Next testimonial"><i class="bi bi-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!--  CONTACT FORM -->
+    <section id="contact" class="contact-section">
+      <div class="container section-header">
+        <h2>Contact Us</h2>
+        <p class="muted">Send us a message and we'll get back to you shortly.</p>
+      </div>
+
+      <div class="container contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+            <small class="error" id="nameError" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            <small class="error" id="emailError" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <small class="error" id="messageError" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <span class="form-feedback" id="formFeedback" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <!--Contact Info-->
+        <aside class="contact-info" aria-label="Contact information">
+          <div class="info-card">
+            <h3>Office</h3>
+            <p>TechHive HQ, Islamabad, Pakistan</p>
+          </div>
+          <div class="info-card">
+            <h3>Email</h3>
+            <p>hello@techhive.example</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!--FOOTER  -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> TechHive. All rights reserved.</p>
+      <ul class="social">
+        <li><a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a></li>
+        <li><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
